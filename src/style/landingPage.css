@@ -1,0 +1,66 @@
+/* Layout Utama */
+.myBG {
+  min-height: 100vh;
+  background: url("../assets/images/bg/main.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro {
+  flex-grow: 1; /* Membuat intro mengisi ruang sisa di antara Navbar dan bagian bawah */
+  display: flex;
+  justify-content: center; /* Mengubah ke center agar lebih simetris */
+  align-items: center;
+  padding-bottom: 50px;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+/* Bagian Kategori Film */
+.trending,
+.superhero {
+  padding: 50px 0;
+  background-size: cover;
+  background-attachment: fixed; /* Memberikan efek paralaks saat discroll */
+}
+
+.trending {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../assets/images/bg/scifi.jpg");
+}
+
+.superhero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../assets/images/bg/spiderman.jpg");
+}
+
+/* Card Film */
+.movieWrapper {
+  margin-bottom: 30px;
+}
+
+.movieImage {
+  background-color: #212529; /* Dark theme */
+  border: none;
+  transition: transform 0.3s ease; /* Efek halus saat dihover */
+}
+
+.movieImage:hover {
+  transform: scale(1.05); /* Zoom sedikit saat kursor diarahkan ke kartu */
+}
+
+.images {
+  width: 100%;
+  height: 450px; /* Tinggi yang konsisten */
+  object-fit: cover; /* Penting agar gambar tidak gepeng */
+}
